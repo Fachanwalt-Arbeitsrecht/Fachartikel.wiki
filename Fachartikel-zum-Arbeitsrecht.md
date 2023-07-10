@@ -22,7 +22,6 @@
 
 [Kündigung einer Schwangeren](https://www.ra-potratz.de/kuendigung-einer-schwangeren.html)
 
-[Zu spät zur Arbeit: Wer Lohn bzw. Gehalt will, sollte auch bei Schnee und Glatteis pünktlich sein](https://www.ra-potratz.de/zu-spaet-zur-arbeit-wer-
-lohn-bzw-gehalt-will-sollte-auch-bei-schnee-und-glatteis-puenktlich-sein.html)
+[Zu spät zur Arbeit: Wer Lohn bzw. Gehalt will, sollte auch bei Schnee und Glatteis pünktlich sein](https://www.ra-potratz.de/zu-spaet-zur-arbeit-wer-lohn-bzw-gehalt-will-sollte-auch-bei-schnee-und-glatteis-puenktlich-sein.html)
 
 [Einstellung schwerbehinderter Arbeitnehmer – Chance oder Risiko?](https://www.ra-potratz.de/einstellung-schwerbehinderter-arbeitnehmer-chance-oder-risiko.html)
